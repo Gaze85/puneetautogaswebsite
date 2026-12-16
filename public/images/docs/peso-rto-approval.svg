@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" fill="none">
+  <rect width="600" height="760" fill="#F8FAFC"/>
+  <rect x="28" y="28" width="544" height="704" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="28" y="28" width="544" height="84" rx="12" fill="#16A34A"/>
+  <text x="60" y="72" fill="#FFFFFF" font-family="sans-serif" font-size="20" font-weight="700">PESO &amp; RTO CNG FITMENT APPROVAL</text>
+  <text x="60" y="96" fill="#DCFCE7" font-family="sans-serif" font-size="13">Authorized Retro-Fitment Center • Lucknow RTO Compliant</text>
+  <rect x="60" y="148" width="480" height="58" rx="8" fill="#FEF3C7"/>
+  <text x="80" y="182" fill="#B45309" font-family="sans-serif" font-size="16" font-weight="700">Approval Ref: UP32-RFC-XXXX-2026 (Masked)</text>
+  <rect x="60" y="236" width="480" height="22" rx="4" fill="#E2E8F0"/>
+  <rect x="60" y="274" width="420" height="22" rx="4" fill="#E2E8F0"/>
+  <rect x="60" y="370" width="480" height="120" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="80" y="408" fill="#334155" font-family="sans-serif" font-size="15" font-weight="700">Center: Puneet Auto Gas Pvt. Ltd., Ring Road</text>
+  <text x="80" y="438" fill="#475569" font-family="sans-serif" font-size="14">Scope: BS-IV / BS-VI Sequential &amp; Auto CNG Kit Retro-fitment</text>
+  <text x="80" y="466" fill="#16A34A" font-family="sans-serif" font-size="13" font-weight="600">Status: Active &amp; Verified for RC Endorsement</text>
+</svg>

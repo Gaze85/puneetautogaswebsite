@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#F8FAFC"/>
+  <rect x="24" y="24" width="592" height="352" rx="16" fill="#0F172A"/>
+  <rect x="48" y="48" width="200" height="30" rx="15" fill="#16A34A"/>
+  <text x="64" y="68" fill="#FFFFFF" font-family="sans-serif" font-size="13" font-weight="700">RAEBAREILI ROAD</text>
+  <text x="48" y="128" fill="#FFFFFF" font-family="sans-serif" font-size="26" font-weight="700">Haibatmau Mawaiya, LKO</text>
+  <text x="48" y="162" fill="#94A3B8" font-family="sans-serif" font-size="16">Tyres • Batteries • CNG Fitment Support</text>
+  <rect x="48" y="210" width="544" height="130" rx="12" fill="#1E293B" stroke="#334155"/>
+  <text x="72" y="255" fill="#4ADE80" font-family="sans-serif" font-size="15" font-weight="700">REPLACE WITH REAL BRANCH PHOTO</text>
+  <text x="72" y="285" fill="#CBD5E1" font-family="sans-serif" font-size="14">public/images/branches/raebareli-road.svg</text>
+</svg>

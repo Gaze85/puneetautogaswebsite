@@ -1,0 +1,167 @@
+export const serviceCategories = [
+  { id: 'all', label: 'All Services & Products' },
+  { id: 'cng-kits', label: 'CNG Conversion Kits' },
+  { id: 'hydrotesting', label: 'CNG Hydrotesting' },
+  { id: 'ev', label: 'Electric Vehicles & E-Rickshaws' },
+  { id: 'tyres', label: 'Tyres' },
+  { id: 'batteries-solar', label: 'Batteries & Solar' },
+];
+
+export const servicesList = [
+  {
+    id: 'sequential-cng-car',
+    category: 'cng-kits',
+    badge: 'RTO Approved • BS-IV / BS-VI',
+    title: 'Sequential CNG Conversion Kits (Cars)',
+    brands: ['Lovato', 'Gastech'],
+    summary:
+      'Precision multi-point sequential injection CNG kits for petrol hatchbacks, sedans, and SUVs with clean wiring looms and smooth pickup.',
+    specs: [
+      'ECU-calibrated sequential gas injection',
+      'Zero wire-cut harness couplers & raised boot stand',
+      'Complete Form 22A / RTO RC endorsement paperwork',
+      'Compatible with leading BS-IV & BS-VI petrol engines',
+    ],
+    whatsappProduct: 'Sequential CNG Conversion Kit (Car)',
+    contactPhone: '9415548729',
+  },
+  {
+    id: 'conventional-cng-auto',
+    category: 'cng-kits',
+    badge: 'Commercial & 3-Wheeler',
+    title: 'Conventional CNG Kits (Cars & Autos)',
+    brands: ['Lovato', 'Gastech'],
+    summary:
+      'Heavy-duty, high-mileage conventional CNG kits tailored for three-wheeler autos and commercial fleet vehicles across Lucknow.',
+    specs: [
+      'High-durability reducer & mixer assembly',
+      'Optimized for daily commercial mileage',
+      'PESO-approved cylinder & high-pressure valve',
+      'Fast installation & calibration turnaround',
+    ],
+    whatsappProduct: 'Conventional CNG Kit (Auto / Commercial)',
+    contactPhone: '9118894329',
+  },
+  {
+    id: 'cng-hydrotesting',
+    category: 'hydrotesting',
+    badge: 'Mandatory Every 3 Years',
+    title: 'CNG Cylinder Hydrotesting & Certification',
+    brands: ['PESO Compliant', 'IS:15490'],
+    summary:
+      'Government-mandated 250-bar hydrostatic stretch testing, internal cleaning, valve inspection, and official compliance plate stamping.',
+    specs: [
+      'High-pressure hydrostatic expansion & leak testing',
+      'Internal rust & oil-sludge ultrasonic flushing',
+      'Official hydrotest compliance certificate & plate update',
+      'Required every 3 years for safe CNG refuelling',
+    ],
+    whatsappProduct: 'CNG Cylinder Hydrotesting Service',
+    contactPhone: '9415548729',
+  },
+  {
+    id: 'odysse-ev-scooters',
+    category: 'ev',
+    badge: 'EV Showroom • Zero Emission',
+    isEv: true,
+    title: 'Odysse Electric Scooters',
+    brands: ['Odysse Electric'],
+    summary:
+      'Stylish high-speed and low-speed electric scooters built for Lucknow commutes with removable/fixed battery options and low running cost.',
+    specs: [
+      'Running cost under ₹0.25/km',
+      'Digital cluster, disc brakes & reverse assist',
+      'Authorized showroom warranty & genuine spares',
+      'Test rides & easy financing assistance at Ring Road',
+    ],
+    whatsappProduct: 'Odysse Electric Scooter',
+    contactPhone: '9118444053',
+  },
+  {
+    id: 'tez-erickshaw-loader',
+    category: 'ev',
+    badge: 'EV Commercial',
+    isEv: true,
+    title: 'Tez E-Rickshaw & E-Loader',
+    brands: ['Tez EV'],
+    summary:
+      'Heavy-chassis electric passenger rickshaws and cargo e-loaders designed for high payload capacity and reliable daily earnings.',
+    specs: [
+      'Reinforced heavy-duty tubular chassis',
+      'High-torque motor for flyovers & steep inclines',
+      'Long-range battery pack compatibility',
+      'Commercial registration & loan guidance',
+    ],
+    whatsappProduct: 'Tez E-Rickshaw / E-Loader',
+    contactPhone: '9118444053',
+  },
+  {
+    id: 'mayuri-grand-ecart',
+    category: 'ev',
+    badge: 'EV Commercial',
+    isEv: true,
+    title: 'Mayuri Grand E-Rickshaw & E-Cart',
+    brands: ['Mayuri'],
+    summary:
+      'India’s trusted Mayuri passenger e-rickshaws and cargo e-carts offering superior suspension comfort and proven resale value.',
+    specs: [
+      'Spacious passenger cabin & ergonomic driver seat',
+      'Heavy suspension & waterproof controller housing',
+      'Available in Passenger & E-Cart Cargo variants',
+      'Complete after-sales support at Ring Road EV hub',
+    ],
+    whatsappProduct: 'Mayuri Grand E-Rickshaw / E-Cart',
+    contactPhone: '9118444053',
+  },
+  {
+    id: 'branded-tyres',
+    category: 'tyres',
+    badge: 'Car • Bike • Commercial',
+    title: 'Branded Tyres (CEAT, Apollo, Yokohama)',
+    brands: ['CEAT', 'Apollo', 'Yokohama'],
+    summary:
+      'Fresh-batch tubeless and tube-type tyres for passenger cars, SUVs, two-wheelers, e-rickshaws, and light commercial vehicles.',
+    specs: [
+      'Genuine OEM manufacturer warranty coverage',
+      'Wide size inventory across 4 Lucknow branches',
+      'CNG-weight-rated rear tyres for sedans & MPVs',
+      'Quick fitment & valve replacement',
+    ],
+    whatsappProduct: 'Branded Tyres (CEAT / Apollo / Yokohama)',
+    contactPhone: '8935085551',
+  },
+  {
+    id: 'exide-automotive-inverter',
+    category: 'batteries-solar',
+    badge: 'Authorized Exide Dealer',
+    title: 'Exide Automotive & Inverter Batteries',
+    brands: ['Exide'],
+    summary:
+      'Zero-maintenance automotive batteries for cars/two-wheelers/e-rickshaws plus tall-tubular inverter batteries for long power backup.',
+    specs: [
+      'Instant old-battery exchange discount',
+      'Digital warranty registration on purchase',
+      'Free battery health & alternator voltage check',
+      'Available at Ring Road, Gomtinagar, Jankipuram & Raebareli Rd',
+    ],
+    whatsappProduct: 'Exide Automotive / Inverter Battery',
+    contactPhone: '8009127000',
+  },
+  {
+    id: 'exide-solar-solutions',
+    category: 'batteries-solar',
+    badge: 'Clean Solar Energy',
+    title: 'Exide Solar PCU, Batteries & Panels',
+    brands: ['Exide Solar'],
+    summary:
+      'High-efficiency solar inverters (PCU), deep-cycle solar tubular batteries, and mono/poly solar panels for homes and shops.',
+    specs: [
+      'C10 rated deep-discharge solar batteries',
+      'Smart MPPT / PWM Solar PCU options',
+      'Reduces monthly grid electricity bills',
+      'Consultation for home & commercial backup loads',
+    ],
+    whatsappProduct: 'Exide Solar PCU / Batteries / Panels',
+    contactPhone: '9118444035',
+  },
+];
