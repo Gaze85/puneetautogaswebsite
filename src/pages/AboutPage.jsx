@@ -66,11 +66,11 @@ export default function AboutPage() {
 
           <div className="mt-8 grid gap-6 lg:grid-cols-12">
             <div className="rounded-3xl border border-slate-200 bg-slate-900 p-6 text-white sm:p-8 lg:col-span-7">
-              <div className="flex flex-col gap-6 sm:flex-row sm:items-center">
+              <div className="flex flex-col items-start gap-4">
                 <img
                   src={ownerProfile.photo}
                   alt={ownerProfile.name}
-                  className="h-28 w-28 shrink-0 rounded-2xl border-2 border-amber-500/80 object-cover"
+                  className="h-40 w-36 rounded-2xl border-2 border-amber-500/80 bg-white object-cover object-top shadow-lg"
                 />
                 <div>
                   <span className="inline-block rounded-full bg-amber-500/20 px-3 py-1 text-xs font-bold text-amber-300">
@@ -82,7 +82,7 @@ export default function AboutPage() {
                   <p className="text-sm font-semibold text-green-400">{ownerProfile.title}</p>
                 </div>
               </div>
-              <p className="mt-5 text-sm leading-relaxed text-slate-300">{ownerProfile.bio}</p>
+              <p className="mt-4 text-sm leading-relaxed text-slate-300">{ownerProfile.bio}</p>
               <blockquote className="mt-4 rounded-xl border border-slate-700 bg-slate-800/70 p-4 text-xs italic leading-relaxed text-slate-200 sm:text-sm">
                 {ownerProfile.message}
               </blockquote>

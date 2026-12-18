@@ -44,49 +44,49 @@ export default function TeamPage() {
       {/* Owner Spotlight (Full Width) */}
       <section className="bg-white py-12 sm:py-14">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="overflow-hidden rounded-3xl border border-slate-200 bg-gradient-to-br from-slate-900 via-slate-900 to-slate-800 text-white shadow-lg">
-            <div className="grid items-center gap-8 p-6 sm:p-10 lg:grid-cols-12">
-              <div className="lg:col-span-4">
-                <div className="mx-auto max-w-xs overflow-hidden rounded-2xl border-2 border-amber-500/70 bg-slate-800 shadow-xl">
+          <div className="overflow-hidden rounded-3xl border border-slate-200 bg-gradient-to-br from-slate-900 via-slate-900 to-slate-800 p-6 text-white shadow-lg sm:p-10">
+            <div className="mx-auto max-w-4xl">
+              <div className="flex flex-col items-start gap-6">
+                <div className="h-48 w-44 overflow-hidden rounded-2xl border-2 border-amber-500/80 bg-white shadow-xl sm:h-56 sm:w-52">
                   <img
                     src={ownerProfile.photo}
                     alt={ownerProfile.name}
-                    className="aspect-square w-full object-cover"
+                    className="h-full w-full object-cover object-top"
                   />
                 </div>
-              </div>
 
-              <div className="lg:col-span-8">
-                <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-500/20 px-3 py-1 text-xs font-bold uppercase tracking-wider text-amber-300 ring-1 ring-amber-400/40">
-                  <Award className="h-3.5 w-3.5" />
-                  <span>{ownerProfile.tenure}</span>
-                </span>
+                <div>
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-500/20 px-3 py-1 text-xs font-bold uppercase tracking-wider text-amber-300 ring-1 ring-amber-400/40">
+                    <Award className="h-3.5 w-3.5" />
+                    <span>{ownerProfile.tenure}</span>
+                  </span>
 
-                <h2 className="mt-3 font-display text-2xl font-extrabold text-white sm:text-3xl">
-                  {ownerProfile.name}
-                </h2>
-                <p className="mt-1 text-sm font-semibold text-green-400">
-                  {ownerProfile.title}
-                </p>
+                  <h2 className="mt-3 font-display text-2xl font-extrabold text-white sm:text-3xl">
+                    {ownerProfile.name}
+                  </h2>
+                  <p className="mt-1 text-sm font-semibold text-green-400">
+                    {ownerProfile.title}
+                  </p>
 
-                <p className="mt-4 text-sm leading-relaxed text-slate-300 sm:text-base">
-                  {ownerProfile.bio}
-                </p>
+                  <p className="mt-4 text-sm leading-relaxed text-slate-300 sm:text-base">
+                    {ownerProfile.bio}
+                  </p>
 
-                <blockquote className="mt-5 rounded-2xl border border-slate-700 bg-slate-800/70 p-4 text-sm italic leading-relaxed text-slate-100">
-                  {ownerProfile.message}
-                </blockquote>
+                  <blockquote className="mt-5 rounded-2xl border border-slate-700 bg-slate-800/70 p-4 text-sm italic leading-relaxed text-slate-100">
+                    {ownerProfile.message}
+                  </blockquote>
 
-                <div className="mt-5 flex flex-wrap gap-3">
-                  {ownerProfile.highlights.map((item) => (
-                    <span
-                      key={item}
-                      className="inline-flex items-center gap-1.5 rounded-lg bg-white/10 px-3 py-1.5 text-xs font-semibold text-slate-100"
-                    >
-                      <CheckCircle2 className="h-3.5 w-3.5 text-green-400" />
-                      <span>{item}</span>
-                    </span>
-                  ))}
+                  <div className="mt-5 flex flex-wrap gap-3">
+                    {ownerProfile.highlights.map((item) => (
+                      <span
+                        key={item}
+                        className="inline-flex items-center gap-1.5 rounded-lg bg-white/10 px-3 py-1.5 text-xs font-semibold text-slate-100"
+                      >
+                        <CheckCircle2 className="h-3.5 w-3.5 text-green-400" />
+                        <span>{item}</span>
+                      </span>
+                    ))}
+                  </div>
                 </div>
               </div>
             </div>

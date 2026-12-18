@@ -19,6 +19,11 @@ export default function GroupLegacySection() {
 
             <div className="mt-6 grid gap-3 sm:grid-cols-2">
               <div className="rounded-2xl border border-slate-800 bg-slate-800/70 p-4">
+                <img
+                  src={ownerProfile.photo}
+                  alt={ownerProfile.name}
+                  className="mb-3 h-24 w-24 rounded-2xl border-2 border-amber-500/80 bg-white object-cover object-top shadow-md"
+                />
                 <p className="text-xs font-bold uppercase tracking-wider text-amber-400">
                   Managing Director
                 </p>

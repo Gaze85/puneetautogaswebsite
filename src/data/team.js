@@ -2,7 +2,7 @@ export const ownerProfile = {
   name: 'Mr. R.S. Jaiswal (Puneet)',
   title: 'Founder & Managing Director — Puneet Auto Gas Pvt. Ltd.',
   tenure: 'Journey Since 1998 • Regd. 2004 • 100+ Team Members',
-  photo: '/images/team/owner-founder.svg',
+  photo: '/images/team/rs-jaiswal.jpg',
   bio: 'Starting in 1998 with ₹180 in his pocket and an initial capital of ₹1,000–₹20,000, Mr. R.S. Jaiswal (nicknamed Puneet) built "Puneet — The Group of Companies" from a single LPG fitment bay into a ₹13.65 Crore+ automotive & green-energy group (2,438× growth by 2018), serving institutional fleets like CMS School, TATA, OLA, and Ford alongside thousands of Lucknow families.',
   message:
     '“We wanted to create a quality company capable of satisfying consumer needs in a rapidly changing market — delivering the right product, at the right price, on time, with empathy and customer delight.”',
