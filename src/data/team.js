@@ -37,13 +37,13 @@ export const staffDepartments = [
           'Hello Laxmi Shankar ji, I would like to enquire about CNG Kit installation or Cylinder Hydrotesting at Ring Road Head Office.',
       },
       {
-        name: 'Saif Singh',
+        name: 'Salil Singh',
         phone: '9335255948',
         role: 'Branch Lead — CNG, Tyre & Battery',
         branch: 'Raebareli Road Branch',
         bestFor: 'CNG Fitment Support, Tyres & Batteries (Raebareli Rd)',
         whatsappMessage:
-          'Hello Saif Singh ji, I need assistance with CNG support / Tyres / Batteries at the Raebareli Road branch.',
+          'Hello Salil Singh ji, I need assistance with CNG support / Tyres / Batteries at the Raebareli Road branch.',
       },
       {
         name: 'Pushpendra Yadav',
@@ -107,13 +107,13 @@ export const staffDepartments = [
           'Hello Rehman ji, I need tyre replacement pricing at the Jankipuram branch.',
       },
       {
-        name: 'Saif Singh',
+        name: 'Salil Singh',
         phone: '9335255948',
         role: 'Multi-Category Branch Lead',
         branch: 'Raebareli Road Branch',
         bestFor: 'Tyres, Batteries & CNG Support (Raebareli Road)',
         whatsappMessage:
-          'Hello Saif Singh ji, I would like a tyre quote at the Raebareli Road branch.',
+          'Hello Salil Singh ji, I would like a tyre quote at the Raebareli Road branch.',
       },
     ],
   },
@@ -151,13 +151,13 @@ export const staffDepartments = [
           'Hello Rakesh Yadav ji, I need an automotive or inverter battery at Jankipuram.',
       },
       {
-        name: 'Saif Singh',
+        name: 'Salil Singh',
         phone: '9335255948',
         role: 'Multi-Category Branch Lead',
         branch: 'Raebareli Road Branch',
         bestFor: 'Batteries, Tyres & CNG Support (Raebareli Road)',
         whatsappMessage:
-          'Hello Saif Singh ji, please help me with battery availability at Raebareli Road.',
+          'Hello Salil Singh ji, please help me with battery availability at Raebareli Road.',
       },
     ],
   },

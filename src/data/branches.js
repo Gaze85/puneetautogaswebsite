@@ -97,7 +97,7 @@ export const branches = [
     mapsUrl:
       'https://www.google.com/maps/search/?api=1&query=283+A+Haibatmau+Mawaiya+Raebareli+Road+Lucknow',
     contacts: [
-      { name: 'Saif Singh', phone: '9335255948', department: 'Tyre / Battery / CNG' },
+      { name: 'Salil Singh', phone: '9335255948', department: 'Tyre / Battery / CNG' },
     ],
   },
   {
