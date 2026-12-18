@@ -5,6 +5,7 @@ export const serviceCategories = [
   { id: 'ev', label: 'Electric Vehicles & E-Rickshaws' },
   { id: 'tyres', label: 'Tyres' },
   { id: 'batteries-solar', label: 'Batteries & Solar' },
+  { id: 'accessories', label: 'Car Designer & Accessories' },
 ];
 
 export const servicesList = [
@@ -13,11 +14,11 @@ export const servicesList = [
     category: 'cng-kits',
     badge: 'RTO Approved • BS-IV / BS-VI',
     title: 'Sequential CNG Conversion Kits (Cars)',
-    brands: ['Lovato', 'Gastech'],
+    brands: ['Lovato', 'Gastech', 'Tartarini Italy'],
     summary:
-      'Precision multi-point sequential injection CNG kits for petrol hatchbacks, sedans, and SUVs with clean wiring looms and smooth pickup.',
+      'Precision multi-point sequential injection CNG kits for petrol hatchbacks, sedans, and SUVs with clean wiring looms, LED fuel-switch diagnostics, and smooth pickup.',
     specs: [
-      'ECU-calibrated sequential gas injection',
+      'ECU-calibrated sequential gas injection with Petrol/Gas LED switch',
       'Zero wire-cut harness couplers & raised boot stand',
       'Complete Form 22A / RTO RC endorsement paperwork',
       'Compatible with leading BS-IV & BS-VI petrol engines',
@@ -29,15 +30,15 @@ export const servicesList = [
     id: 'conventional-cng-auto',
     category: 'cng-kits',
     badge: 'Commercial & 3-Wheeler',
-    title: 'Conventional CNG Kits (Cars & Autos)',
-    brands: ['Lovato', 'Gastech'],
+    title: 'Conventional CNG & Auto LPG Kits (Cars & Autos)',
+    brands: ['Lovato', 'Gastech', 'Hovel', 'Tartarini'],
     summary:
-      'Heavy-duty, high-mileage conventional CNG kits tailored for three-wheeler autos and commercial fleet vehicles across Lucknow.',
+      'Heavy-duty, high-mileage conventional CNG & Auto LPG kits built to IS 14899, UN R67 & AS/NZS 3509 standards with MV-01 safety relief valves.',
     specs: [
-      'High-durability reducer & mixer assembly',
-      'Optimized for daily commercial mileage',
-      'PESO-approved cylinder & high-pressure valve',
-      'Fast installation & calibration turnaround',
+      'Cylindrical (200–400 mm) & Toroidal (180–270 mm) tank options',
+      'Multi-function self-closing MV-01 valve with pressure relief device',
+      'PESO-approved cylinder & high-pressure piping',
+      'Fast installation & calibration turnaround for commercial fleets',
     ],
     whatsappProduct: 'Conventional CNG Kit (Auto / Commercial)',
     contactPhone: '9118894329',
@@ -152,7 +153,7 @@ export const servicesList = [
     category: 'batteries-solar',
     badge: 'Clean Solar Energy',
     title: 'Exide Solar PCU, Batteries & Panels',
-    brands: ['Exide Solar'],
+    brands: ['Exide Solar', 'Puneet Energy'],
     summary:
       'High-efficiency solar inverters (PCU), deep-cycle solar tubular batteries, and mono/poly solar panels for homes and shops.',
     specs: [
@@ -162,6 +163,23 @@ export const servicesList = [
       'Consultation for home & commercial backup loads',
     ],
     whatsappProduct: 'Exide Solar PCU / Batteries / Panels',
+    contactPhone: '9118444035',
+  },
+  {
+    id: 'puneet-car-designer-accessories',
+    category: 'accessories',
+    badge: 'Est. 2008 • Ring Road',
+    title: 'The Puneet Car Designer & Good Air Accessories',
+    brands: ['Puneet Good Air', 'Car Designer'],
+    summary:
+      'Automotive accessories, interior & exterior styling, seat covers, audio/lighting upgrades, and showroom-grade car conditioning near Vin Palace, Ring Road.',
+    specs: [
+      'Genuine car accessories & custom interior upgrades',
+      'Pre-delivery vehicle conditioning & detailing',
+      'Backed by Puneet – Good Air Accessories (since 2008)',
+      'Located beside Hotel Park Inn, Ring Road, Lucknow 226022',
+    ],
+    whatsappProduct: 'Car Accessories / The Puneet Car Designer',
     contactPhone: '9118444035',
   },
 ];

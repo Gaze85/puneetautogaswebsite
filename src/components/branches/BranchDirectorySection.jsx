@@ -79,6 +79,12 @@ export default function BranchDirectorySection({ maxItems = null }) {
                   <span>{branch.address}</span>
                 </p>
 
+                {branch.googleProfileTag && (
+                  <p className="mt-2 rounded-lg bg-green-50 px-2.5 py-1.5 text-[11px] font-semibold text-green-800">
+                    {branch.googleProfileTag}
+                  </p>
+                )}
+
                 {/* What They Do Tags */}
                 <div className="mt-4">
                   <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400">

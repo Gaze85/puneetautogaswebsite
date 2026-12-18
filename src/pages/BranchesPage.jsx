@@ -1,5 +1,6 @@
-import { MapPin, Phone } from 'lucide-react';
+import { MapPin, Phone, BadgeCheck } from 'lucide-react';
 import { buildTelUrl, siteConfig } from '../data/siteConfig';
+import { verifiedGoogleListings } from '../data/aboutGroup';
 import SectionHeading from '../components/common/SectionHeading';
 import BranchDirectorySection from '../components/branches/BranchDirectorySection';
 
@@ -37,6 +38,45 @@ export default function BranchesPage() {
       <section className="bg-slate-50 py-12 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <BranchDirectorySection />
+        </div>
+      </section>
+
+      {/* 7 Verified Google Business Profiles */}
+      <section className="bg-white py-12 sm:py-16">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <SectionHeading
+            eyebrow="Google Business Profile Registry"
+            title="7 Verified Google Business Listings Across Lucknow"
+            subtitle="All 7 group entities and store locations are verified on Google Business Profile for easy navigation and authentic customer reviews."
+          />
+
+          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {verifiedGoogleListings.map((listing) => (
+              <div
+                key={listing.id}
+                className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-slate-50/70 p-5"
+              >
+                <div>
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-xs font-bold text-slate-400">#{listing.id}</span>
+                    <span className="inline-flex items-center gap-1 rounded-full bg-green-100 px-2.5 py-0.5 text-[11px] font-bold text-green-800">
+                      <BadgeCheck className="h-3.5 w-3.5" />
+                      <span>{listing.status}</span>
+                    </span>
+                  </div>
+                  <h3 className="mt-2 font-display text-base font-bold text-slate-900">
+                    {listing.businessName}
+                  </h3>
+                  <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
+                    {listing.address}
+                  </p>
+                </div>
+                <p className="mt-3 border-t border-slate-200 pt-2.5 font-mono text-[11px] font-semibold text-slate-500">
+                  Store Code: {listing.storeCode}
+                </p>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
     </div>

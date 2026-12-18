@@ -120,6 +120,10 @@ export default function Footer() {
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-green-400" />
                 <span className="text-slate-300">{siteConfig.headOfficeAddress}</span>
               </li>
+              <li className="text-xs text-slate-400">
+                <span className="font-semibold text-slate-300">Regd. Office:</span>{' '}
+                {siteConfig.registeredOfficeAddress}
+              </li>
               <li>
                 <a
                   href={buildTelUrl(siteConfig.phone)}

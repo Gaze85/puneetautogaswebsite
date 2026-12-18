@@ -1,5 +1,5 @@
 import { Phone, MessageCircle, Award, MapPin, CheckCircle2, Briefcase } from 'lucide-react';
-import { ownerProfile, staffDepartments } from '../data/team';
+import { coDirectorProfile, ownerProfile, staffDepartments } from '../data/team';
 import { buildTelUrl, buildWhatsAppUrl } from '../data/siteConfig';
 import SectionHeading from '../components/common/SectionHeading';
 
@@ -88,6 +88,24 @@ export default function TeamPage() {
                     </span>
                   ))}
                 </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Co-Director / CEO Card */}
+          <div className="mt-6 rounded-2xl border border-slate-200 bg-slate-50 p-6 sm:p-7">
+            <div className="flex flex-col justify-between gap-4 md:flex-row md:items-center">
+              <div>
+                <span className="inline-block rounded-full bg-green-100 px-3 py-1 text-xs font-bold text-green-800">
+                  {coDirectorProfile.tenure}
+                </span>
+                <h3 className="mt-2 font-display text-xl font-extrabold text-slate-900 sm:text-2xl">
+                  {coDirectorProfile.name}
+                </h3>
+                <p className="text-sm font-semibold text-green-700">{coDirectorProfile.title}</p>
+                <p className="mt-2 max-w-4xl text-sm leading-relaxed text-slate-600">
+                  {coDirectorProfile.bio}
+                </p>
               </div>
             </div>
           </div>

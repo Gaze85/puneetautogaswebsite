@@ -1,16 +1,23 @@
 export const ownerProfile = {
-  name: 'Founder & Managing Director — Puneet Auto Gas Group',
-  title: 'Founder & Managing Director',
-  tenure: '18+ Years Serving Lucknow',
+  name: 'Mr. R.S. Jaiswal (Puneet)',
+  title: 'Founder & Managing Director — Puneet Auto Gas Pvt. Ltd.',
+  tenure: 'Journey Since 1998 • Regd. 2004 • 100+ Team Members',
   photo: '/images/team/owner-founder.svg',
-  bio: 'With over 18 years of hands-on leadership in Lucknow’s clean fuel and automotive aftermarket ecosystem, our Founder built Puneet Auto Gas Pvt. Ltd. & Puneet Tyre & Battery Co. around one promise: genuine products, transparent pricing, and 100% government-compliant workmanship across every branch.',
+  bio: 'Starting in 1998 with ₹180 in his pocket and an initial capital of ₹1,000–₹20,000, Mr. R.S. Jaiswal (nicknamed Puneet) built "Puneet — The Group of Companies" from a single LPG fitment bay into a ₹13.65 Crore+ automotive & green-energy group (2,438× growth by 2018), serving institutional fleets like CMS School, TATA, OLA, and Ford alongside thousands of Lucknow families.',
   message:
-    '“Where quality meets affordability — whether you visit us for an RTO-approved CNG kit, a mandatory 3-year cylinder hydrotest, an electric scooter or e-rickshaw, or a genuine Exide battery and branded tyre, our specialist team stands behind every fitment.”',
+    '“We wanted to create a quality company capable of satisfying consumer needs in a rapidly changing market — delivering the right product, at the right price, on time, with empathy and customer delight.”',
   highlights: [
-    '6 Active Locations Across Lucknow',
-    'PESO & RTO Compliance First',
-    'Direct Specialist Accountability',
+    'Founded 1998 • Regd. 2004 • Pvt. Ltd. 2014',
+    '7 Verified Google Business Profiles',
+    '100+ Dedicated Staff & Technicians',
   ],
+};
+
+export const coDirectorProfile = {
+  name: 'Mrs. Archana Jaiswal',
+  title: 'CEO & Director — Puneet Auto Gas Pvt. Ltd.',
+  tenure: 'Co-Leader • Quality, Operations & Welfare',
+  bio: 'Leading strategic operations, compliance governance, and customer care at Puneet Auto Gas Pvt. Ltd. (LPG & CNG Retro-Fitment Center), ensuring transparent pricing, employee welfare through Puneet Welfare Society, and consistent service standards across every Lucknow branch.',
 };
 
 export const staffDepartments = [

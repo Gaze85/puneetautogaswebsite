@@ -2,6 +2,7 @@ import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import Layout from './components/layout/Layout';
 import ScrollToTop from './components/common/ScrollToTop';
 import HomePage from './pages/HomePage';
+import AboutPage from './pages/AboutPage';
 import ServicesPage from './pages/ServicesPage';
 import BranchesPage from './pages/BranchesPage';
 import TeamPage from './pages/TeamPage';
@@ -17,6 +18,7 @@ export default function App() {
       <Layout>
         <Routes>
           <Route path="/" element={<HomePage />} />
+          <Route path="/about" element={<AboutPage />} />
           <Route path="/services" element={<ServicesPage />} />
           <Route path="/branches" element={<BranchesPage />} />
           <Route path="/team" element={<TeamPage />} />

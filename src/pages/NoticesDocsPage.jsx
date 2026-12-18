@@ -1,6 +1,7 @@
 import { useState } from 'react';
-import { Megaphone, FileCheck2, Lock, Eye, Calendar, MapPin } from 'lucide-react';
+import { Megaphone, FileCheck2, Lock, Eye, Calendar, MapPin, Award } from 'lucide-react';
 import { officialNotices, officialDocuments } from '../data/documents';
+import { historicalAwards } from '../data/aboutGroup';
 import SectionHeading from '../components/common/SectionHeading';
 import DocumentViewerModal from '../components/docs/DocumentViewerModal';
 
@@ -124,6 +125,38 @@ export default function NoticesDocsPage() {
                   <Eye className="h-4 w-4" />
                   <span>View Watermarked Doc</span>
                 </button>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Awards & Recognitions */}
+      <section className="bg-slate-50 py-12 sm:py-16">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <SectionHeading
+            eyebrow="Milestones & Recognitions"
+            title="Government Authorizations, OEM Certificates & Press"
+            subtitle="Verified historical certifications spanning Italian Tartarini & Hovel gas systems, ISO 9001:2000 compliance, and U.P. Government recognitions."
+          />
+
+          <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {historicalAwards.map((award) => (
+              <article
+                key={award.title}
+                className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs"
+              >
+                <div className="flex items-center justify-between gap-2">
+                  <span className="inline-flex items-center gap-1 rounded-full bg-amber-50 px-2.5 py-1 text-xs font-bold text-amber-800 ring-1 ring-amber-200">
+                    <Award className="h-3.5 w-3.5" />
+                    <span>{award.year}</span>
+                  </span>
+                </div>
+                <h3 className="mt-3 font-display text-base font-bold text-slate-900">
+                  {award.title}
+                </h3>
+                <p className="mt-0.5 text-xs font-semibold text-green-700">{award.issuer}</p>
+                <p className="mt-2 text-xs leading-relaxed text-slate-600">{award.detail}</p>
               </article>
             ))}
           </div>

@@ -8,6 +8,7 @@ import FeaturedServices from '../components/home/FeaturedServices';
 import BeforeAfterPreview from '../components/home/BeforeAfterPreview';
 import ReviewsCarousel from '../components/home/ReviewsCarousel';
 import FaqAccordion from '../components/home/FaqAccordion';
+import GroupLegacySection from '../components/home/GroupLegacySection';
 import BranchDirectorySection from '../components/branches/BranchDirectorySection';
 import SectionHeading from '../components/common/SectionHeading';
 import RevealOnScroll from '../components/common/RevealOnScroll';
@@ -25,6 +26,10 @@ export default function HomePage() {
 
       <RevealOnScroll>
         <FeaturedServices />
+      </RevealOnScroll>
+
+      <RevealOnScroll>
+        <GroupLegacySection />
       </RevealOnScroll>
 
       {/* Branches Preview & Interactive Filter */}

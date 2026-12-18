@@ -8,7 +8,7 @@ export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   const navLinkClass = ({ isActive }) =>
-    `whitespace-nowrap rounded-lg px-2.5 py-2 text-sm font-semibold transition-colors ${
+    `whitespace-nowrap rounded-lg px-2 py-2 text-[13px] font-semibold transition-colors ${
       isActive
         ? 'bg-green-50 text-green-700'
         : 'text-slate-700 hover:bg-slate-50 hover:text-green-700'
