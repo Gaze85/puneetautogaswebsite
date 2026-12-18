@@ -2,19 +2,23 @@ import { siteConfig } from '../../data/siteConfig';
 
 export default function BrandMark({ size = 'md', showSubtitle = false, lightText = false }) {
   const circleSizes = {
-    sm: 'h-9 w-9 text-base',
-    md: 'h-10 w-10 text-lg',
-    lg: 'h-12 w-12 text-xl',
+    sm: 'h-10 w-10',
+    md: 'h-11 w-11 sm:h-12 sm:w-12',
+    lg: 'h-14 w-14',
   };
 
   return (
     <div className="inline-flex items-center gap-3">
       <div
-        className={`relative flex shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-green-600 via-green-700 to-emerald-800 font-display font-extrabold text-white shadow-sm ring-2 ring-amber-500/90 ${circleSizes[size]}`}
-        aria-hidden="true"
+        className={`relative flex shrink-0 items-center justify-center overflow-hidden rounded-full bg-white p-0.5 shadow-sm ring-1 ${
+          lightText ? 'ring-white/25' : 'ring-slate-200'
+        } ${circleSizes[size]}`}
       >
-        <span>{siteConfig.monogram}</span>
-        <span className="absolute -bottom-0.5 -right-0.5 h-3 w-3 rounded-full border-2 border-white bg-amber-500" />
+        <img
+          src={siteConfig.logoImage}
+          alt={`${siteConfig.shortBrandName} Logo`}
+          className="h-full w-full rounded-full object-contain"
+        />
       </div>
       <div className="leading-tight">
         <span

@@ -3,6 +3,7 @@ export const siteConfig = {
   coBrandName: 'Puneet Tyre & Battery Co.',
   shortBrandName: 'Puneet Auto Gas',
   monogram: 'P',
+  logoImage: '/images/logo.png',
   city: 'Lucknow, India',
   yearsServed: '18+',
   phone: '+917311166639',
