@@ -1,5 +1,5 @@
 import { Phone, MessageCircle, Award, MapPin, CheckCircle2, Briefcase } from 'lucide-react';
-import { coDirectorProfile, ownerProfile, staffDepartments } from '../data/team';
+import { coDirectorProfile, ownerProfile, seniorExecutiveProfile, staffDepartments } from '../data/team';
 import { buildTelUrl, buildWhatsAppUrl } from '../data/siteConfig';
 import SectionHeading from '../components/common/SectionHeading';
 
@@ -105,6 +105,31 @@ export default function TeamPage() {
                 <p className="text-sm font-semibold text-green-700">{coDirectorProfile.title}</p>
                 <p className="mt-2 max-w-4xl text-sm leading-relaxed text-slate-600">
                   {coDirectorProfile.bio}
+                </p>
+              </div>
+            </div>
+          </div>
+
+          {/* Senior Executive Manager — Under R.S. Jaiswal */}
+          <div className="mt-6 rounded-2xl border border-slate-200 bg-white p-6 shadow-xs sm:p-7">
+            <div className="flex flex-col items-start gap-5 sm:flex-row sm:items-center">
+              <img
+                src={seniorExecutiveProfile.photo}
+                alt={seniorExecutiveProfile.name}
+                className="h-36 w-32 shrink-0 rounded-2xl border-2 border-green-600/80 bg-slate-100 object-cover object-top shadow-md"
+              />
+              <div>
+                <span className="inline-block rounded-full bg-green-100 px-3 py-1 text-xs font-bold text-green-800">
+                  {seniorExecutiveProfile.tenure}
+                </span>
+                <h3 className="mt-2 font-display text-xl font-extrabold text-slate-900 sm:text-2xl">
+                  {seniorExecutiveProfile.name}
+                </h3>
+                <p className="text-sm font-semibold text-green-700">
+                  {seniorExecutiveProfile.title}
+                </p>
+                <p className="mt-2 max-w-4xl text-sm leading-relaxed text-slate-600">
+                  {seniorExecutiveProfile.bio}
                 </p>
               </div>
             </div>

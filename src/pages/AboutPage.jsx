@@ -20,7 +20,7 @@ import {
   historicalAwards,
   institutionalClients,
 } from '../data/aboutGroup';
-import { coDirectorProfile, ownerProfile } from '../data/team';
+import { coDirectorProfile, ownerProfile, seniorExecutiveProfile } from '../data/team';
 import SectionHeading from '../components/common/SectionHeading';
 
 export default function AboutPage() {
@@ -109,6 +109,31 @@ export default function AboutPage() {
                 </div>
                 <p className="mt-1.5 text-xs leading-relaxed text-amber-950">
                   {groupOverview.pressHighlight.text}
+                </p>
+              </div>
+            </div>
+          </div>
+
+          {/* Senior Executive Manager — Under R.S. Jaiswal */}
+          <div className="mt-6 rounded-3xl border border-slate-200 bg-white p-6 shadow-xs sm:p-8">
+            <div className="flex flex-col items-start gap-6 sm:flex-row sm:items-center">
+              <img
+                src={seniorExecutiveProfile.photo}
+                alt={seniorExecutiveProfile.name}
+                className="h-36 w-32 shrink-0 rounded-2xl border-2 border-green-600/80 bg-slate-100 object-cover object-top shadow-md"
+              />
+              <div>
+                <span className="inline-block rounded-full bg-green-100 px-3 py-1 text-xs font-bold text-green-800">
+                  {seniorExecutiveProfile.tenure}
+                </span>
+                <h3 className="mt-2 font-display text-2xl font-extrabold text-slate-900">
+                  {seniorExecutiveProfile.name}
+                </h3>
+                <p className="text-sm font-semibold text-green-700">
+                  {seniorExecutiveProfile.title}
+                </p>
+                <p className="mt-3 max-w-3xl text-sm leading-relaxed text-slate-600">
+                  {seniorExecutiveProfile.bio}
                 </p>
               </div>
             </div>

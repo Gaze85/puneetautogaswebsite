@@ -20,6 +20,15 @@ export const coDirectorProfile = {
   bio: 'Leading strategic operations, compliance governance, and customer care at Puneet Auto Gas Pvt. Ltd. (LPG & CNG Retro-Fitment Center), ensuring transparent pricing, employee welfare through Puneet Welfare Society, and consistent service standards across every Lucknow branch.',
 };
 
+export const seniorExecutiveProfile = {
+  name: 'Firoj Ahmad',
+  title: 'Senior Executive Manager — Puneet Auto Gas Headquarters',
+  tenure: '~20 Years of Dedicated Service • Ring Road HQ',
+  photo: '/images/team/firoj-ahmad.jpg',
+  branch: 'Head Office – Ring Road, Lucknow',
+  bio: 'Working at Puneet Auto Gas Headquarters for nearly 20 years, Firoj Ahmad oversees daily HQ operations, customer coordination, CNG fitment scheduling, and multi-branch supervision directly under Managing Director Mr. R.S. Jaiswal.',
+};
+
 export const staffDepartments = [
   {
     id: 'cng-hydrotesting',

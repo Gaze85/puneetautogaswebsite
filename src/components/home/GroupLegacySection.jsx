@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { Award, Building2, Handshake, ArrowRight, Newspaper } from 'lucide-react';
 import { groupOverview, institutionalClients } from '../../data/aboutGroup';
-import { ownerProfile, coDirectorProfile } from '../../data/team';
+import { ownerProfile, coDirectorProfile, seniorExecutiveProfile } from '../../data/team';
 import SectionHeading from '../common/SectionHeading';
 
 export default function GroupLegacySection() {
@@ -44,6 +44,24 @@ export default function GroupLegacySection() {
                 <p className="mt-0.5 text-xs text-slate-300">
                   Operations, Compliance &amp; Welfare Leadership
                 </p>
+              </div>
+              <div className="flex flex-col items-start gap-4 rounded-2xl border border-slate-800 bg-slate-800/70 p-4 sm:col-span-2 sm:flex-row sm:items-center">
+                <img
+                  src={seniorExecutiveProfile.photo}
+                  alt={seniorExecutiveProfile.name}
+                  className="h-20 w-20 shrink-0 rounded-2xl border-2 border-green-500/80 bg-slate-100 object-cover object-top shadow-md"
+                />
+                <div>
+                  <p className="text-xs font-bold uppercase tracking-wider text-green-400">
+                    Senior Executive Manager • ~20 Years
+                  </p>
+                  <p className="mt-0.5 font-display text-base font-bold text-white">
+                    {seniorExecutiveProfile.name}
+                  </p>
+                  <p className="mt-0.5 text-xs text-slate-300">
+                    Puneet Auto Gas Headquarters, Ring Road, Lucknow
+                  </p>
+                </div>
               </div>
             </div>
 
